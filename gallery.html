@@ -1,0 +1,293 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Gym Gallery - Muscle UP GYM</title>
+    
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Oswald:wght@400;500;600;700&display=swap"
+        rel="stylesheet">
+
+    <!-- CSS Stylesheet -->
+    <link rel="stylesheet" href="style.css?v=1.1">
+</head>
+
+<body>
+
+    <!-- Header / Navigation -->
+    <header class="main-header scrolled">
+        <div class="container header-container">
+            <!-- Brand Logo -->
+            <a href="index.html#home" class="logo" aria-label="Muscle UP GYM Home">
+                <img src="pictures/MUSCLE UP LOGO.jpeg" alt="Muscle UP GYM Logo" class="logo-img">
+                <span class="gym-name-text">Muscle UP GYM</span>
+            </a>
+
+            <!-- Navigation Links -->
+            <nav class="nav-menu">
+                <ul class="nav-list">
+                    <li><a href="index.html#home" class="nav-link">Home</a></li>
+                    <li><a href="index.html#about" class="nav-link">About Us</a></li>
+                    <li><a href="index.html#programs" class="nav-link">Programs</a></li>
+                    <li><a href="index.html#trainers" class="nav-link">Coaches</a></li>
+                    <li><a href="index.html#membership" class="nav-link">Membership</a></li>
+                    <li><a href="gallery.html" class="nav-link active">Gallery</a></li>
+                </ul>
+            </nav>
+
+            <!-- Navigation Actions -->
+            <div class="nav-actions">
+                <a href="index.html#membership" class="btn btn-primary btn-sm">JOIN NOW</a>
+                <!-- Mobile Toggle Hamburger -->
+                <button class="menu-toggle" id="menu-toggle" aria-label="Toggle navigation drawer">
+                    <span class="bar"></span>
+                    <span class="bar"></span>
+                    <span class="bar"></span>
+                </button>
+            </div>
+        </div>
+    </header>
+
+    <!-- Mobile Drawer -->
+    <div class="mobile-drawer" id="mobile-drawer">
+        <div class="drawer-header">
+            <a href="index.html#home" class="logo logo-drawer" aria-label="Muscle UP GYM Home">
+                <img src="pictures/MUSCLE UP LOGO.jpeg" alt="Muscle UP GYM Logo" class="logo-img">
+                <span class="gym-name-text">Muscle UP GYM</span>
+            </a>
+            <button class="drawer-close" id="drawer-close" aria-label="Close navigation drawer">&times;</button>
+        </div>
+        <nav class="drawer-nav">
+            <ul class="drawer-list">
+                <li><a href="index.html#home" class="drawer-link">Home</a></li>
+                <li><a href="index.html#about" class="drawer-link">About Us</a></li>
+                <li><a href="index.html#programs" class="drawer-link">Programs</a></li>
+                <li><a href="index.html#trainers" class="drawer-link">Coaches</a></li>
+                <li><a href="index.html#membership" class="drawer-link">Membership</a></li>
+                <li><a href="gallery.html" class="drawer-link active">Gallery</a></li>
+            </ul>
+        </nav>
+    </div>
+
+    <!-- Main Content -->
+    <main style="padding-top: var(--header-height);">
+
+        <!-- Gallery Section -->
+        <section id="gallery" class="gallery-section section-padding" aria-labelledby="gallery-heading">
+            <div class="container">
+                <div class="section-header scroll-reveal">
+                    <span class="section-eyebrow">GALLERY</span>
+                    <h2 id="gallery-heading" class="section-title">MACHINES & DUMBBELLS</h2>
+                </div>
+                <div class="gallery-grid scroll-reveal delay-1">
+                    <!-- Item 1 -->
+                    <div class="gallery-item size-tall">
+                        <img src="https://images.unsplash.com/photo-1586401100295-7a8096fd231a?q=80&w=600&auto=format&fit=crop" alt="Premium Dumbbells Rack">
+                        <div class="gallery-overlay">
+                            <span>Dumbbells Rack</span>
+                        </div>
+                    </div>
+                    <!-- Item 2 -->
+                    <div class="gallery-item">
+                        <img src="https://images.unsplash.com/photo-1541534741688-6078c6bfb5c5?q=80&w=600&auto=format&fit=crop" alt="Chest Press Machine">
+                        <div class="gallery-overlay">
+                            <span>Chest Press Machine</span>
+                        </div>
+                    </div>
+                    <!-- Item 3 -->
+                    <div class="gallery-item size-wide">
+                        <img src="https://images.unsplash.com/photo-1605296867424-35fc25c9212a?q=80&w=600&auto=format&fit=crop" alt="Cable Crossover Training">
+                        <div class="gallery-overlay">
+                            <span>Cable Crossover Machine</span>
+                        </div>
+                    </div>
+                    <!-- Item 4 -->
+                    <div class="gallery-item">
+                        <img src="https://images.unsplash.com/photo-1638536532686-d610adfc8e5c?q=80&w=600&auto=format&fit=crop" alt="Adjustable Dumbbells">
+                        <div class="gallery-overlay">
+                            <span>Adjustable Dumbbells</span>
+                        </div>
+                    </div>
+                    <!-- Item 5 -->
+                    <div class="gallery-item size-tall">
+                        <img src="https://images.unsplash.com/photo-1574680096145-d05b474e2155?q=80&w=600&auto=format&fit=crop" alt="Leg Extension Machine">
+                        <div class="gallery-overlay">
+                            <span>Leg Extension Machine</span>
+                        </div>
+                    </div>
+                    <!-- Item 6 -->
+                    <div class="gallery-item">
+                        <img src="https://images.unsplash.com/photo-1526506118085-60ce8714f8c5?q=80&w=600&auto=format&fit=crop" alt="Dumbbells Close Up">
+                        <div class="gallery-overlay">
+                            <span>Steel Dumbbells</span>
+                        </div>
+                    </div>
+                    <!-- Item 7 -->
+                    <div class="gallery-item size-wide">
+                        <img src="https://images.unsplash.com/photo-1534438327276-14e5300c3a48?q=80&w=600&auto=format&fit=crop" alt="Lat Pulldown Workout">
+                        <div class="gallery-overlay">
+                            <span>Lat Pulldown Machine</span>
+                        </div>
+                    </div>
+                    <!-- Item 8 -->
+                    <div class="gallery-item">
+                        <img src="https://images.unsplash.com/photo-1581009146145-b5ef050c2e1e?q=80&w=600&auto=format&fit=crop" alt="Dumbbell Bicep Curl">
+                        <div class="gallery-overlay">
+                            <span>Dumbbell Workouts</span>
+                        </div>
+                    </div>
+                    <!-- Item 9 -->
+                    <div class="gallery-item">
+                        <img src="https://images.unsplash.com/photo-1517838277536-f5f99be501cd?q=80&w=600&auto=format&fit=crop" alt="Smith Machine Squats">
+                        <div class="gallery-overlay">
+                            <span>Smith Machine</span>
+                        </div>
+                    </div>
+                    <!-- Item 10 -->
+                    <div class="gallery-item size-tall">
+                        <img src="https://images.unsplash.com/photo-1532029837206-abbe2b7620e3?q=80&w=600&auto=format&fit=crop" alt="Dumbbell Rows">
+                        <div class="gallery-overlay">
+                            <span>Single-Arm Rows</span>
+                        </div>
+                    </div>
+                    <!-- Item 11 -->
+                    <div class="gallery-item size-wide">
+                        <img src="https://images.unsplash.com/photo-1517963879433-6ad2b056d712?q=80&w=600&auto=format&fit=crop" alt="Leg Press Workout">
+                        <div class="gallery-overlay">
+                            <span>Leg Press Workout</span>
+                        </div>
+                    </div>
+                    <!-- Item 12 -->
+                    <div class="gallery-item">
+                        <img src="https://images.unsplash.com/photo-1638536532686-d610adfc8e5c?q=80&w=600&auto=format&fit=crop" alt="Hex Dumbbells">
+                        <div class="gallery-overlay">
+                            <span>Heavy Hex Dumbbells</span>
+                        </div>
+                    </div>
+                    <!-- Item 13 -->
+                    <div class="gallery-item">
+                        <img src="https://images.unsplash.com/photo-1584735935682-2f2b69dff9d2?q=80&w=600&auto=format&fit=crop" alt="Shoulder Press Machine">
+                        <div class="gallery-overlay">
+                            <span>Shoulder Press Machine</span>
+                        </div>
+                    </div>
+                    <!-- Item 14 -->
+                    <div class="gallery-item size-wide">
+                        <img src="https://images.unsplash.com/photo-1583454110551-21f2fa2afe61?q=80&w=600&auto=format&fit=crop" alt="Dumbbells Conditioning">
+                        <div class="gallery-overlay">
+                            <span>Dumbbell Strength</span>
+                        </div>
+                    </div>
+                    <!-- Item 15 -->
+                    <div class="gallery-item">
+                        <img src="https://images.unsplash.com/photo-1517838277536-f5f99be501cd?q=80&w=600&auto=format&fit=crop" alt="Seated Cable Row">
+                        <div class="gallery-overlay">
+                            <span>Seated Cable Rows</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+    </main>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container footer-grid">
+            <!-- Brand Column -->
+            <div class="footer-col brand-col">
+                <a href="index.html#home" class="logo footer-logo" aria-label="Muscle UP GYM Home">
+                    <img src="pictures/MUSCLE UP LOGO.jpeg" alt="Muscle UP GYM Logo" class="logo-img">
+                    <span class="gym-name-text">Muscle UP GYM</span>
+                </a>
+                <p class="brand-desc">
+                    Elite fitness space designed for high-performance training, custom health metrics optimization, and
+                    clean physical transformation.
+                </p>
+                <div class="footer-socials">
+                    <a href="#" aria-label="Muscle UP GYM Facebook"><i data-lucide="facebook"></i></a>
+                    <a href="https://www.instagram.com/muscleupjaipur?igsh=azV0bnNnMWhrb2g3" target="_blank" rel="noopener noreferrer" aria-label="Muscle UP GYM Instagram"><i data-lucide="instagram"></i></a>
+                    <a href="#" aria-label="Muscle UP GYM Twitter"><i data-lucide="twitter"></i></a>
+                    <a href="#" aria-label="Muscle UP GYM YouTube"><i data-lucide="youtube"></i></a>
+                </div>
+            </div>
+
+            <!-- Quick Links -->
+            <div class="footer-col">
+                <h3>Quick Links</h3>
+                <ul class="footer-links">
+                    <li><a href="index.html#home">Home</a></li>
+                    <li><a href="index.html#about">About Us</a></li>
+                    <li><a href="index.html#programs">Programs</a></li>
+                    <li><a href="index.html#trainers">Coaches</a></li>
+                    <li><a href="index.html#membership">Membership</a></li>
+                    <li><a href="gallery.html">Gallery</a></li>
+                </ul>
+            </div>
+
+            <!-- Programs List -->
+            <div class="footer-col">
+                <h3>Programs</h3>
+                <ul class="footer-links">
+                    <li><a href="index.html#programs">Strength Training</a></li>
+                    <li><a href="index.html#programs">Personal Training</a></li>
+                    <li><a href="index.html#programs">Functional Fitness</a></li>
+                    <li><a href="index.html#programs">Cross Training</a></li>
+                    <li><a href="index.html#programs">Cardio Fitness</a></li>
+                    <li><a href="index.html#programs">Weight Management</a></li>
+                </ul>
+            </div>
+
+            <!-- Newsletter Input Form -->
+            <div class="footer-col newsletter-col">
+                <h3>Stay Motivated</h3>
+                <p>Subscribe to receive fitness blueprints, nutrition tips, and limited-time offer announcements.</p>
+                <form id="newsletter-form" class="newsletter-form" novalidate>
+                    <div class="newsletter-input-group">
+                        <input type="email" id="newsletter-email" placeholder="Your Email Address"
+                            aria-label="Newsletter email address" required>
+                        <button type="submit" class="newsletter-btn" aria-label="Subscribe to newsletter"><i
+                                data-lucide="send"></i></button>
+                    </div>
+                    <span class="newsletter-error" id="newsletter-error">Please enter a valid email.</span>
+                    <span class="newsletter-success" id="newsletter-success">Subscribed successfully!</span>
+                </form>
+            </div>
+        </div>
+
+        <!-- Lower Footer Copyright -->
+        <div class="lower-footer">
+            <div class="container lower-footer-container">
+                <p>© 2026 <span class="gym-name-text">Muscle UP GYM</span>. All Rights Reserved.</p>
+                <div class="legal-links">
+                    <a href="#">Privacy Policy</a>
+                    <a href="#">Terms & Conditions</a>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Gallery Lightbox Modal Backdrop -->
+    <div id="lightbox" class="lightbox" aria-hidden="true" role="dialog" aria-label="Image lightbox preview">
+        <button class="lightbox-close" id="lightbox-close" aria-label="Close Lightbox Modal">&times;</button>
+        <button class="lightbox-nav prev" id="lightbox-prev" aria-label="Previous Image">&#10094;</button>
+        <div class="lightbox-content">
+            <img id="lightbox-img" src="" alt="Enlarged gallery view">
+            <div id="lightbox-caption" class="lightbox-caption">Caption text</div>
+        </div>
+        <button class="lightbox-nav next" id="lightbox-next" aria-label="Next Image">&#10095;</button>
+    </div>
+
+    <!-- Lucide Icons CDN Script -->
+    <script src="https://unpkg.com/lucide@latest"></script>
+
+    <!-- Custom JavaScript -->
+    <script src="script.js?v=1.1"></script>
+</body>
+
+</html>

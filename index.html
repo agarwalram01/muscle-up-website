@@ -1,0 +1,794 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description"
+        content="Muscle UP GYM - Premium performance center. Access world-class equipment, elite coaching, and customized nutrition & training plans. Open 24/7.">
+    <meta name="keywords"
+        content="Muscle UP GYM, gym, personal training, strength conditioning, fitness center, premium gym">
+    <meta name="author" content="Muscle UP GYM">
+
+    <!-- Open Graph Metadata -->
+    <meta property="og:title" content="Muscle UP GYM | Premium Gym & Performance Center">
+    <meta property="og:description"
+        content="Build your body, build your power. Train in our elite dark-themed athletic center. Certified coaches, advanced gear, and 24/7 access.">
+    <meta property="og:image"
+        content="pictures/landing_img.jpeg">
+    <meta property="og:type" content="website">
+
+    <!-- Page Title -->
+    <title>Muscle UP GYM | Premium Gym & Performance Center</title>
+
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Oswald:wght@400;500;600;700&display=swap"
+        rel="stylesheet">
+
+    <!-- CSS Stylesheet -->
+    <link rel="stylesheet" href="style.css?v=1.1">
+</head>
+
+<body>
+
+    <!-- Minimalist Premium Preloader -->
+    <div id="preloader" class="preloader">
+        <div class="loader-content">
+            <h1 class="loader-logo"><span class="gym-name-text">Muscle UP GYM</span></h1>
+            <div class="loader-bar-container">
+                <div class="loader-bar"></div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Header & Navigation -->
+    <header class="main-header" id="header">
+        <div class="header-container">
+            <!-- Brand Logo -->
+            <a href="#home" class="logo" aria-label="Muscle UP GYM Home">
+                <img src="pictures/MUSCLE UP LOGO.jpeg" alt="Muscle UP GYM Logo" class="logo-img">
+                <span class="gym-name-text">Muscle UP GYM</span>
+            </a>
+
+            <!-- Desktop Navigation Links -->
+            <nav class="nav-menu" id="nav-menu" aria-label="Main Navigation">
+                <ul class="nav-list">
+                    <li><a href="#home" class="nav-link active">Home</a></li>
+                    <li><a href="#about" class="nav-link">About</a></li>
+                    <li><a href="#programs" class="nav-link">Programs</a></li>
+                    <li><a href="#trainers" class="nav-link">Trainers</a></li>
+                    <li><a href="#membership" class="nav-link">Membership</a></li>
+                    <li><a href="gallery.html" class="nav-link">Gallery</a></li>
+                    <li><a href="#contact" class="nav-link">Contact</a></li>
+                </ul>
+            </nav>
+
+            <!-- CTA Actions & Hamburger -->
+            <div class="nav-actions">
+                <a href="#membership" class="btn btn-primary btn-sm cta-nav">JOIN NOW</a>
+                <button class="menu-toggle" id="menu-toggle" aria-expanded="false" aria-controls="nav-menu"
+                    aria-label="Toggle Navigation Menu">
+                    <span class="bar"></span>
+                    <span class="bar"></span>
+                    <span class="bar"></span>
+                </button>
+            </div>
+        </div>
+    </header>
+
+    <!-- Mobile Navigation Drawer Overlay -->
+    <div class="mobile-drawer" id="mobile-drawer">
+        <div class="drawer-header">
+            <a href="#home" class="logo logo-drawer" aria-label="Muscle UP GYM Home">
+                <img src="pictures/MUSCLE UP LOGO.jpeg" alt="Muscle UP GYM Logo" class="logo-img">
+                <span class="gym-name-text">Muscle UP GYM</span>
+            </a>
+            <button class="drawer-close" id="drawer-close" aria-label="Close Menu">
+                <i data-lucide="x"></i>
+            </button>
+        </div>
+        <ul class="drawer-list">
+            <li><a href="#home" class="drawer-link">Home</a></li>
+            <li><a href="#about" class="drawer-link">About</a></li>
+            <li><a href="#programs" class="drawer-link">Programs</a></li>
+            <li><a href="#trainers" class="drawer-link">Trainers</a></li>
+            <li><a href="#membership" class="drawer-link">Membership</a></li>
+            <li><a href="gallery.html" class="drawer-link">Gallery</a></li>
+            <li><a href="#contact" class="drawer-link">Contact</a></li>
+            <li class="drawer-cta"><a href="#membership" class="btn btn-primary btn-block">JOIN NOW</a></li>
+        </ul>
+    </div>
+
+    <!-- Main Content Area -->
+    <main>
+
+        <!-- 1. Hero Section -->
+        <section id="home" class="hero-section" aria-label="Welcome banner">
+            <div class="container hero-grid-layout">
+                <div class="hero-left scroll-reveal">
+                    <p class="hero-eyebrow">TRANSFORM YOUR BODY</p>
+                    <h1 class="hero-title">
+                        STRONGER<br><span class="text-accent">EVERYDAY</span>
+                    </h1>
+                    <p class="hero-desc">
+                        Build strength, improve performance and become the best version of yourself.
+                    </p>
+                    <div class="hero-buttons">
+                        <a href="#membership" class="btn btn-primary">JOIN NOW</a>
+                        <a href="#programs" class="btn btn-outline">EXPLORE PROGRAMS</a>
+                    </div>
+                    <div class="hero-members">
+                        <div class="avatar-group">
+                            <img src="https://images.unsplash.com/photo-1534528741775-53994a69daeb?q=80&w=100&auto=format&fit=crop" alt="Member" class="avatar-img">
+                            <img src="https://images.unsplash.com/photo-1539571696357-5a69c17a67c6?q=80&w=100&auto=format&fit=crop" alt="Member" class="avatar-img">
+                            <img src="https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?q=80&w=100&auto=format&fit=crop" alt="Member" class="avatar-img">
+                        </div>
+                        <div class="members-info">
+                            <span class="members-count">500+</span>
+                            <span class="members-label">Happy Members</span>
+                        </div>
+                    </div>
+                </div>
+                <div class="hero-right scroll-reveal delay-1">
+                    <div class="hero-image-container">
+                        <img src="https://images.unsplash.com/photo-1534438327276-14e5300c3a48?q=80&w=800&auto=format&fit=crop" alt="Transform Your Body" class="hero-main-img">
+                        <div class="floating-badge shadow-premium">
+                            <div class="badge-icon"><i data-lucide="trending-up"></i></div>
+                            <div class="badge-text">
+                                <span class="badge-title">ACHIEVE</span>
+                                <span class="badge-sub">YOUR GOALS</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Floating Info Strip -->
+            <div class="hero-info-strip scroll-reveal delay-3">
+                <div class="info-item">
+                    <div class="info-icon"><i data-lucide="dumbbell"></i></div>
+                    <div class="info-text">
+                        <span class="info-title">MODERN EQUIPMENT</span>
+                        <span class="info-sub">State-of-the-art machines for the best results.</span>
+                    </div>
+                </div>
+                <div class="info-item">
+                    <div class="info-icon"><i data-lucide="users"></i></div>
+                    <div class="info-text">
+                        <span class="info-title">EXPERT TRAINERS</span>
+                        <span class="info-sub">Certified trainers to guide you every step.</span>
+                    </div>
+                </div>
+                <div class="info-item">
+                    <div class="info-icon"><i data-lucide="clipboard-list"></i></div>
+                    <div class="info-text">
+                        <span class="info-title">PERSONALIZED PLAN</span>
+                        <span class="info-sub">Custom workout & diet plans for you.</span>
+                    </div>
+                </div>
+                <div class="info-item">
+                    <div class="info-icon"><i data-lucide="activity"></i></div>
+                    <div class="info-text">
+                        <span class="info-title">HEALTHY COMMUNITY</span>
+                        <span class="info-sub">Motivation, support and a positive environment.</span>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- 3. About & Join Section -->
+        <section id="about" class="about-join-section section-padding" aria-labelledby="about-heading">
+            <div class="container about-join-grid">
+                <!-- Left: About Us (Split into image and text) -->
+                <div class="about-block scroll-reveal">
+                    <div class="about-block-grid">
+                        <div class="about-img-col">
+                            <img src="https://images.unsplash.com/photo-1540575467063-178a50c2df87?q=80&w=600&auto=format&fit=crop"
+                                alt="Gym Interior" class="about-gym-img">
+                        </div>
+                        <div class="about-text-col">
+                            <span class="block-eyebrow">ABOUT US</span>
+                            <h2 id="about-heading" class="block-title">MORE THAN JUST<br>A GYM</h2>
+                            <p class="block-desc">
+                                At Muscle Up, we believe fitness is not just about looking good, it's about feeling strong, confident and unstoppable. We're here to support your journey with expert guidance and a community that pushes you forward.
+                            </p>
+                            <a href="#contact" class="btn btn-primary btn-sm">LEARN MORE</a>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Right: Join Our Fitness Family Box -->
+                <div class="join-family-block scroll-reveal delay-1">
+                    <div class="join-family-content">
+                        <h2 class="join-title">JOIN OUR<br>FITNESS FAMILY</h2>
+                        <ul class="join-checklist">
+                            <li><i data-lucide="check"></i> No joining fees this month</li>
+                            <li><i data-lucide="check"></i> Access to all gym facilities</li>
+                            <li><i data-lucide="check"></i> Personal trainer consultation</li>
+                            <li><i data-lucide="check"></i> Free fitness assessment</li>
+                        </ul>
+                        <a href="#membership" class="btn btn-dark-accent select-plan-btn" data-plan="Monthly">JOIN NOW</a>
+                    </div>
+                    <div class="join-family-img">
+                        <img src="https://images.unsplash.com/photo-1548690312-e3b507d8c110?q=80&w=400&auto=format&fit=crop"
+                            alt="Fitness Trainer" class="join-cutout-img">
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- 4. Our Programs Section -->
+        <section id="programs" class="programs-section section-padding section-bg" aria-labelledby="programs-heading">
+            <div class="container">
+                <div class="section-header scroll-reveal">
+                    <h2 id="programs-heading" class="section-title">OUR PROGRAMS</h2>
+                </div>
+
+                <div class="programs-grid scroll-reveal delay-1">
+                    <!-- Card 1 -->
+                    <article class="program-card">
+                        <div class="program-img-wrapper">
+                            <img src="https://images.unsplash.com/photo-1517838277536-f5f99be501cd?q=80&w=600&auto=format&fit=crop"
+                                alt="Muscle Gain" class="program-img" loading="lazy">
+                        </div>
+                        <div class="program-content">
+                            <div class="program-icon-badge"><i data-lucide="dumbbell"></i></div>
+                            <h3>MUSCLE GAIN</h3>
+                            <p>Build lean muscle and increase strength.</p>
+                        </div>
+                    </article>
+                    <!-- Card 2 -->
+                    <article class="program-card">
+                        <div class="program-img-wrapper">
+                            <img src="https://images.unsplash.com/photo-1518310383802-640c2de311b2?q=80&w=600&auto=format&fit=crop"
+                                alt="Fat Loss" class="program-img" loading="lazy">
+                        </div>
+                        <div class="program-content">
+                            <div class="program-icon-badge"><i data-lucide="flame"></i></div>
+                            <h3>FAT LOSS</h3>
+                            <p>Lose fat with effective workouts & nutrition.</p>
+                        </div>
+                    </article>
+                    <!-- Card 3 -->
+                    <article class="program-card">
+                        <div class="program-img-wrapper">
+                            <img src="https://images.unsplash.com/photo-1534438327276-14e5300c3a48?q=80&w=600&auto=format&fit=crop"
+                                alt="Strength Training" class="program-img" loading="lazy">
+                        </div>
+                        <div class="program-content">
+                            <div class="program-icon-badge"><i data-lucide="zap"></i></div>
+                            <h3>STRENGTH TRAINING</h3>
+                            <p>Improve endurance, power and strength.</p>
+                        </div>
+                    </article>
+                    <!-- Card 4 -->
+                    <article class="program-card">
+                        <div class="program-img-wrapper">
+                            <img src="https://images.unsplash.com/photo-1518611012118-696072aa579a?q=80&w=600&auto=format&fit=crop"
+                                alt="Yoga & Flexibility" class="program-img" loading="lazy">
+                        </div>
+                        <div class="program-content">
+                            <div class="program-icon-badge"><i data-lucide="sparkles"></i></div>
+                            <h3>YOGA & FLEXIBILITY</h3>
+                            <p>Improve flexibility and mental well-being.</p>
+                        </div>
+                    </article>
+                    <!-- Card 6 -->
+                    <article class="program-card">
+                        <div class="program-img-wrapper">
+                            <img src="https://images.unsplash.com/photo-1571019614242-c5c5dee9f50b?q=80&w=600&auto=format&fit=crop"
+                                alt="Group Classes" class="program-img" loading="lazy">
+                        </div>
+                        <div class="program-content">
+                            <div class="program-icon-badge"><i data-lucide="users"></i></div>
+                            <h3>GROUP CLASSES</h3>
+                            <p>Fun & effective workouts together as a team.</p>
+                        </div>
+                    </article>
+                </div>
+            </div>
+        </section>
+
+        <!-- 6. Trainers Section -->
+        <section id="trainers" class="trainers-section section-padding section-bg" aria-labelledby="trainers-heading">
+            <div class="container">
+                <div class="section-header scroll-reveal">
+                    <span class="section-eyebrow">EXPERTS</span>
+                    <h2 id="trainers-heading" class="section-title">MEET YOUR COACHES</h2>
+                </div>
+
+                <div class="trainers-grid scroll-reveal delay-1">
+                    <!-- Trainer 1 -->
+                    <article class="trainer-card">
+                        <div class="trainer-img-wrapper">
+                            <img src="https://images.unsplash.com/photo-1583454110551-21f2fa2afe61?q=80&w=600&auto=format&fit=crop"
+                                alt="Nikhil Sharma - Head Strength Coach" class="trainer-img" loading="lazy">
+                            <div class="trainer-overlay">
+                                <div class="trainer-socials">
+                                    <a href="#" aria-label="Nikhil Sharma Instagram"><i data-lucide="instagram"></i></a>
+                                    <a href="#" aria-label="Nikhil Sharma Twitter"><i data-lucide="twitter"></i></a>
+                                    <a href="#" aria-label="Nikhil Sharma LinkedIn"><i data-lucide="linkedin"></i></a>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="trainer-content">
+                            <h3>Nikhil Sharma</h3>
+                            <p class="trainer-role">Head Strength Coach</p>
+                            <span class="trainer-exp">8+ Years Experience</span>
+                        </div>
+                    </article>
+                    <!-- Trainer 2 -->
+                    <article class="trainer-card">
+                        <div class="trainer-img-wrapper">
+                            <img src="https://images.unsplash.com/photo-1568602471122-7832951cc4c5?q=80&w=600&auto=format&fit=crop"
+                                alt="Kunal Sharma - Cardio & HIIT Specialist" class="trainer-img"
+                                loading="lazy">
+                            <div class="trainer-overlay">
+                                <div class="trainer-socials">
+                                    <a href="#" aria-label="Kunal Sharma Instagram"><i
+                                            data-lucide="instagram"></i></a>
+                                    <a href="#" aria-label="Kunal Sharma Twitter"><i data-lucide="twitter"></i></a>
+                                    <a href="#" aria-label="Kunal Sharma LinkedIn"><i data-lucide="linkedin"></i></a>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="trainer-content">
+                            <h3>Kunal Sharma</h3>
+                            <p class="trainer-role">Cardio & HIIT Specialist</p>
+                            <span class="trainer-exp">6+ Years Experience</span>
+                        </div>
+                    </article>
+                    <!-- Trainer 3 -->
+                    <article class="trainer-card">
+                        <div class="trainer-img-wrapper">
+                            <img src="https://images.unsplash.com/photo-1571019613454-1cb2f99b2d8b?q=80&w=600&auto=format&fit=crop"
+                                alt="Sonu - Yoga & Conditioning Coach" class="trainer-img" loading="lazy">
+                            <div class="trainer-overlay">
+                                <div class="trainer-socials">
+                                    <a href="#" aria-label="Sonu Instagram"><i data-lucide="instagram"></i></a>
+                                    <a href="#" aria-label="Sonu Twitter"><i data-lucide="twitter"></i></a>
+                                    <a href="#" aria-label="Sonu LinkedIn"><i data-lucide="linkedin"></i></a>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="trainer-content">
+                            <h3>Sonu</h3>
+                            <p class="trainer-role">Yoga & Conditioning Coach</p>
+                            <span class="trainer-exp">5+ Years Experience</span>
+                        </div>
+                    </article>
+                </div>
+            </div>
+        </section>
+
+        <!-- 7. Membership & Testimonial Section -->
+        <section id="membership" class="membership-reviews-section section-padding" aria-labelledby="membership-heading">
+            <div class="container membership-reviews-grid">
+                <!-- Left: Membership Plans -->
+                <div class="membership-block scroll-reveal">
+                    <h2 id="membership-heading" class="section-title-left">MEMBERSHIP PLANS</h2>
+                    
+                    <div class="pricing-grid-layout">
+                        <!-- Card 1: Monthly -->
+                        <div class="pricing-card-layout">
+                            <span class="plan-badge">30% OFF</span>
+                            <div class="plan-header">
+                                <h3>MONTHLY</h3>
+                                <div class="plan-price">
+                                    <span class="original-price">₹4,299</span>
+                                    <span class="current-price">₹3,000</span>
+                                    <span class="price-period">/ month</span>
+                                </div>
+                            </div>
+                            <ul class="plan-features-list">
+                                <li><i data-lucide="check"></i> Full Gym Access</li>
+                                <li><i data-lucide="check"></i> Locker Facility</li>
+                                <li><i data-lucide="check"></i> Basic Assessment</li>
+                                <li><i data-lucide="check"></i> 1 Group Class / week</li>
+                            </ul>
+                            <a href="#contact" class="btn btn-outline btn-block select-plan-btn" data-plan="Monthly">CHOOSE PLAN</a>
+                        </div>
+                        
+                        <!-- Card 2: 3 Months -->
+                        <div class="pricing-card-layout popular">
+                            <span class="plan-badge">30% OFF</span>
+                            <div class="plan-header">
+                                <h3>3 MONTHS</h3>
+                                <div class="plan-price">
+                                    <span class="original-price">₹7,149</span>
+                                    <span class="current-price">₹5,000</span>
+                                    <span class="price-period">/ 3 months</span>
+                                </div>
+                            </div>
+                            <ul class="plan-features-list">
+                                <li><i data-lucide="check"></i> Full Gym Access</li>
+                                <li><i data-lucide="check"></i> Locker Facility</li>
+                                <li><i data-lucide="check"></i> 3 Group Classes / week</li>
+                                <li><i data-lucide="check"></i> 1 Trainer Consultation</li>
+                            </ul>
+                            <a href="#contact" class="btn btn-primary btn-block select-plan-btn" data-plan="3 Months">CHOOSE PLAN</a>
+                        </div>
+                        
+                        <!-- Card 3: 6 Months -->
+                        <div class="pricing-card-layout">
+                            <span class="plan-badge">30% OFF</span>
+                            <div class="plan-header">
+                                <h3>6 MONTHS</h3>
+                                <div class="plan-price">
+                                    <span class="original-price">₹12,859</span>
+                                    <span class="current-price">₹9,000</span>
+                                    <span class="price-period">/ 6 months</span>
+                                </div>
+                            </div>
+                            <ul class="plan-features-list">
+                                <li><i data-lucide="check"></i> Full Gym Access</li>
+                                <li><i data-lucide="check"></i> Locker Facility</li>
+                                <li><i data-lucide="check"></i> Unlimited Group Classes</li>
+                                <li><i data-lucide="check"></i> 2 PT Sessions</li>
+                            </ul>
+                            <a href="#contact" class="btn btn-outline btn-block select-plan-btn" data-plan="6 Months">CHOOSE PLAN</a>
+                        </div>
+                        
+                        <!-- Card 4: Yearly -->
+                        <div class="pricing-card-layout">
+                            <span class="plan-badge">30% OFF</span>
+                            <div class="plan-header">
+                                <h3>YEARLY</h3>
+                                <div class="plan-price">
+                                    <span class="original-price">₹21,429</span>
+                                    <span class="current-price">₹15,000</span>
+                                    <span class="price-period">/ year</span>
+                                </div>
+                            </div>
+                            <ul class="plan-features-list">
+                                <li><i data-lucide="check"></i> Full Gym Access</li>
+                                <li><i data-lucide="check"></i> Locker Facility</li>
+                                <li><i data-lucide="check"></i> Unlimited Group Classes</li>
+                                <li><i data-lucide="check"></i> 4 PT Sessions + Diet Plan</li>
+                            </ul>
+                            <a href="#contact" class="btn btn-outline btn-block select-plan-btn" data-plan="Yearly">CHOOSE PLAN</a>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Right: Testimonial -->
+                <div class="testimonial-side-block scroll-reveal delay-1">
+                    <h2 class="section-title-left">WHAT OUR MEMBERS SAY</h2>
+                    
+                    <div class="testimonial-card-layout">
+                        <div class="quote-symbol">“</div>
+                        <p class="testimonial-quote">
+                            "Muscle Up changed my life! The trainers are amazing and the environment keeps me motivated every day."
+                        </p>
+                        <div class="testimonial-author">
+                            <img src="https://images.unsplash.com/photo-1500648767791-00dcc994a43e?q=80&w=200&auto=format&fit=crop"
+                                alt="Rohit Sharma" class="author-avatar">
+                            <div class="author-meta">
+                                <h4>Rohit Sharma</h4>
+                                <div class="rating-stars">
+                                    <i data-lucide="star" class="star-filled"></i>
+                                    <i data-lucide="star" class="star-filled"></i>
+                                    <i data-lucide="star" class="star-filled"></i>
+                                    <i data-lucide="star" class="star-filled"></i>
+                                    <i data-lucide="star" class="star-filled"></i>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- 7b. Instagram Reels Section -->
+        <section id="instagram-videos" class="instagram-section section-padding" aria-labelledby="instagram-heading">
+            <div class="container">
+                <div class="section-header scroll-reveal">
+                    <h2 id="instagram-heading" class="section-title">WITNESS THE HARD WORK</h2>
+                </div>
+                <div class="instagram-grid scroll-reveal delay-1">
+                    <!-- Video Card 1 -->
+                    <div class="instagram-card">
+                        <div class="insta-header">
+                            <img src="pictures/MUSCLE UP LOGO.jpeg" alt="muscleupjaipur" class="insta-profile-img">
+                            <div class="insta-profile-info">
+                                <span class="insta-username">muscleupjaipur</span>
+                                <span class="insta-audio">Original audio</span>
+                            </div>
+                            <a href="https://www.instagram.com/muscleupjaipur?igsh=azV0bnNnMWhrb2g3" target="_blank" rel="noopener noreferrer" class="insta-view-btn">View profile</a>
+                        </div>
+                        <div class="insta-video-container">
+                            <video src="vedios/vedio1.mp4" loop muted playsinline class="insta-video"></video>
+                            <div class="insta-play-overlay">
+                                <i data-lucide="play" class="insta-play-icon"></i>
+                            </div>
+                        </div>
+                        <div class="insta-footer">
+                            <div class="insta-footer-top">
+                                <a href="https://www.instagram.com/muscleupjaipur?igsh=azV0bnNnMWhrb2g3" target="_blank" rel="noopener noreferrer" class="insta-more-link">View more on Instagram</a>
+                            </div>
+                            <div class="insta-actions">
+                                <div class="insta-actions-left">
+                                    <button aria-label="Like"><i data-lucide="heart"></i></button>
+                                    <button aria-label="Comment"><i data-lucide="message-circle"></i></button>
+                                    <button aria-label="Share"><i data-lucide="send"></i></button>
+                                </div>
+                                <button aria-label="Save" class="insta-action-save"><i data-lucide="bookmark"></i></button>
+                            </div>
+                            <div class="insta-comment-box">
+                                <input type="text" placeholder="Add a comment..." disabled>
+                                <i data-lucide="instagram" class="insta-logo-icon"></i>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Video Card 2 -->
+                    <div class="instagram-card active">
+                        <div class="insta-header">
+                            <img src="pictures/MUSCLE UP LOGO.jpeg" alt="muscleupjaipur" class="insta-profile-img">
+                            <div class="insta-profile-info">
+                                <span class="insta-username">muscleupjaipur</span>
+                                <span class="insta-audio">Original audio</span>
+                            </div>
+                            <a href="https://www.instagram.com/muscleupjaipur?igsh=azV0bnNnMWhrb2g3" target="_blank" rel="noopener noreferrer" class="insta-view-btn">View profile</a>
+                        </div>
+                        <div class="insta-video-container">
+                            <video src="vedios/vedio2.mp4" loop muted playsinline class="insta-video"></video>
+                            <div class="insta-play-overlay">
+                                <i data-lucide="play" class="insta-play-icon"></i>
+                            </div>
+                        </div>
+                        <div class="insta-footer">
+                            <div class="insta-footer-top">
+                                <a href="https://www.instagram.com/muscleupjaipur?igsh=azV0bnNnMWhrb2g3" target="_blank" rel="noopener noreferrer" class="insta-more-link">View more on Instagram</a>
+                            </div>
+                            <div class="insta-actions">
+                                <div class="insta-actions-left">
+                                    <button aria-label="Like"><i data-lucide="heart"></i></button>
+                                    <button aria-label="Comment"><i data-lucide="message-circle"></i></button>
+                                    <button aria-label="Share"><i data-lucide="send"></i></button>
+                                </div>
+                                <button aria-label="Save" class="insta-action-save"><i data-lucide="bookmark"></i></button>
+                            </div>
+                            <div class="insta-comment-box">
+                                <input type="text" placeholder="Add a comment..." disabled>
+                                <i data-lucide="instagram" class="insta-logo-icon"></i>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+
+        <!-- 8. Contact Section -->
+        <section id="contact" class="contact-section section-padding" aria-labelledby="contact-heading">
+            <div class="container contact-grid">
+                <!-- Left Column: Contact Details -->
+                <div class="contact-info scroll-reveal">
+                    <span class="section-eyebrow">GET IN TOUCH</span>
+                    <h2 id="contact-heading" class="section-title">START TRAINING TODAY</h2>
+                    <p class="contact-subtext">Have questions about memberships, coaching packages, or corporate offers?
+                        Reach out and our team will guide you.</p>
+ 
+                    <div class="contact-details-list">
+                        <div class="contact-detail-item">
+                            <div class="contact-icon"><i data-lucide="map-pin"></i></div>
+                            <div>
+                                <h4>Our Location</h4>
+                                <p data-config="address">Kardhani Jhotwara, Opp D Mart</p>
+                            </div>
+                        </div>
+                        <div class="contact-detail-item">
+                            <div class="contact-icon"><i data-lucide="phone"></i></div>
+                            <div>
+                                <h4>Phone Support</h4>
+                                <p><a href="tel:+917732934362" data-config="phone-link"><span data-config="phone">+91 77329 34362</span></a></p>
+                            </div>
+                        </div>
+                        <div class="contact-detail-item">
+                            <div class="contact-icon"><i data-lucide="mail"></i></div>
+                            <div>
+                                <h4>Email Enquiries</h4>
+                                <p><a href="#" data-config="email-link"><span
+                                            data-config="email">info@muscleup.com</span></a></p>
+                            </div>
+                        </div>
+                        <div class="contact-detail-item">
+                            <div class="contact-icon"><i data-lucide="clock"></i></div>
+                            <div>
+                                <h4>Opening Hours</h4>
+                                <p><strong>Mon - Sat Morning:</strong> 5:00 AM - 11:00 AM</p>
+                                <p><strong>Mon - Sat Evening:</strong> 4:00 PM - 10:00 PM</p>
+                                <p><strong>Sunday:</strong> Closed</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+ 
+                <!-- Right Column: Contact Form -->
+                <div class="contact-form-wrapper scroll-reveal delay-1">
+                    <form id="contact-form" class="contact-form" novalidate>
+                        <div class="form-row">
+                            <div class="form-group">
+                                <label for="contact-name">Full Name</label>
+                                <input type="text" id="contact-name" name="name" placeholder="John Doe" required>
+                                <span class="error-msg" id="name-error">Please enter your full name.</span>
+                            </div>
+                            <div class="form-group">
+                                <label for="contact-phone">Phone Number</label>
+                                <input type="tel" id="contact-phone" name="phone" placeholder="e.g. 771234567"
+                                    required>
+                                <span class="error-msg" id="phone-error">Please enter a valid mobile number.</span>
+                            </div>
+                        </div>
+ 
+                        <div class="form-group">
+                            <label for="contact-email">Email Address</label>
+                            <input type="email" id="contact-email" name="email" placeholder="john@example.com" required>
+                            <span class="error-msg" id="email-error">Please enter a valid email address.</span>
+                        </div>
+ 
+                        <div class="form-group">
+                            <label for="contact-goal">Selected Membership Plan</label>
+                            <select id="contact-goal" name="goal" required>
+                                <option value="" disabled selected>Select your plan</option>
+                                <option value="Monthly">Monthly Plan (₹3,000/mo)</option>
+                                <option value="3 Months">3 Months Plan (₹5,000/3mo)</option>
+                                <option value="6 Months">6 Months Plan (₹9,000/6mo)</option>
+                                <option value="Yearly">Yearly Plan (₹15,000/yr)</option>
+                            </select>
+                            <span class="error-msg" id="goal-error">Please select a membership plan.</span>
+                        </div>
+ 
+                        <div class="form-group">
+                            <label for="contact-message">Your Message</label>
+                            <textarea id="contact-message" name="message" rows="4" placeholder="How can we help you?"
+                                required></textarea>
+                            <span class="error-msg" id="message-error">Please write a short message.</span>
+                        </div>
+ 
+                        <button type="submit" class="btn btn-primary btn-block">SEND MESSAGE</button>
+                    </form>
+ 
+                    <!-- Submission Success Box -->
+                    <div id="contact-success" class="form-success-box hidden">
+                        <div class="success-icon"><i data-lucide="check-circle"></i></div>
+                        <h3>MESSAGE SENT SUCCESSFULLY!</h3>
+                        <p>Thank you for reaching out to <span class="gym-name-text">Muscle Up Health and Performance</span>. A
+                            performance coach will connect with you within 24 hours.</p>
+                        <button class="btn btn-outline btn-sm btn-close-success" id="btn-close-success">Send Another
+                            Message</button>
+                    </div>
+                </div>
+            </div>
+
+            <!-- 18b. Interactive Google Maps Embed -->
+            <div class="contact-map container scroll-reveal delay-2">
+                <iframe 
+                    src="https://maps.google.com/maps?q=DMart%20Kardhani%20Jhotwara%20Jaipur&t=&z=16&ie=UTF8&iwloc=&output=embed" 
+                    allowfullscreen="" 
+                    loading="lazy" 
+                    referrerpolicy="no-referrer-when-downgrade"
+                    title="Muscle UP GYM Location Map">
+                </iframe>
+            </div>
+        </section>
+
+    </main>
+
+    <!-- 14. Footer -->
+    <footer class="footer">
+        <div class="container footer-grid">
+            <!-- Brand Column -->
+            <div class="footer-col brand-col">
+                <a href="#home" class="logo footer-logo" aria-label="Muscle UP GYM Home">
+                    <img src="pictures/MUSCLE UP LOGO.jpeg" alt="Muscle UP GYM Logo" class="logo-img">
+                    <span class="gym-name-text">Muscle UP GYM</span>
+                </a>
+                <p class="brand-desc">
+                    Elite fitness space designed for high-performance training, custom health metrics optimization, and
+                    clean physical transformation.
+                </p>
+                <div class="footer-socials">
+                    <a href="#" aria-label="Muscle UP GYM Facebook"><i data-lucide="facebook"></i></a>
+                    <a href="https://www.instagram.com/muscleupjaipur?igsh=azV0bnNnMWhrb2g3" target="_blank" rel="noopener noreferrer" aria-label="Muscle UP GYM Instagram"><i data-lucide="instagram"></i></a>
+                    <a href="#" aria-label="Muscle UP GYM Twitter"><i data-lucide="twitter"></i></a>
+                    <a href="#" aria-label="Muscle UP GYM YouTube"><i data-lucide="youtube"></i></a>
+                </div>
+            </div>
+
+            <!-- Quick Links -->
+            <div class="footer-col">
+                <h3>Quick Links</h3>
+                <ul class="footer-links">
+                    <li><a href="#home">Home</a></li>
+                    <li><a href="#about">About Us</a></li>
+                    <li><a href="#programs">Programs</a></li>
+                    <li><a href="#trainers">Coaches</a></li>
+                    <li><a href="#membership">Membership</a></li>
+                    <li><a href="gallery.html">Gallery</a></li>
+                </ul>
+            </div>
+
+            <!-- Programs List -->
+            <div class="footer-col">
+                <h3>Programs</h3>
+                <ul class="footer-links">
+                    <li><a href="#programs">Strength Training</a></li>
+                    <li><a href="#programs">Personal Training</a></li>
+                    <li><a href="#programs">Functional Fitness</a></li>
+                    <li><a href="#programs">Cross Training</a></li>
+                    <li><a href="#programs">Cardio Fitness</a></li>
+                    <li><a href="#programs">Weight Management</a></li>
+                </ul>
+            </div>
+
+            <!-- Newsletter Input Form -->
+            <div class="footer-col newsletter-col">
+                <h3>Stay Motivated</h3>
+                <p>Subscribe to receive fitness blueprints, nutrition tips, and limited-time offer announcements.</p>
+                <form id="newsletter-form" class="newsletter-form" novalidate>
+                    <div class="newsletter-input-group">
+                        <input type="email" id="newsletter-email" placeholder="Your Email Address"
+                            aria-label="Newsletter email address" required>
+                        <button type="submit" class="newsletter-btn" aria-label="Subscribe to newsletter"><i
+                                data-lucide="send"></i></button>
+                    </div>
+                    <span class="newsletter-error" id="newsletter-error">Please enter a valid email.</span>
+                    <span class="newsletter-success" id="newsletter-success">Subscribed successfully!</span>
+                </form>
+            </div>
+        </div>
+
+        <!-- Lower Footer Copyright -->
+        <div class="lower-footer">
+            <div class="container lower-footer-container">
+                <p>© 2026 <span class="gym-name-text">Muscle UP GYM</span>. All Rights Reserved.</p>
+                <div class="legal-links">
+                    <a href="#">Privacy Policy</a>
+                    <a href="#">Terms & Conditions</a>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <!-- 15. Floating WhatsApp Button -->
+    <a href="#" class="whatsapp-btn" id="whatsapp-btn" target="_blank" rel="noopener noreferrer"
+        aria-label="Chat with Muscle UP GYM on WhatsApp">
+        <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none"
+            stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"
+            class="lucide lucide-message-circle">
+            <path d="M7.9 20A9 9 0 1 0 4 16.1L2 22Z" />
+            <path d="M8 12h.01" />
+            <path d="M12 12h.01" />
+            <path d="M16 12h.01" />
+        </svg>
+    </a>
+
+    <!-- Back to Top Utility Button -->
+    <button class="back-to-top" id="back-to-top" aria-label="Scroll back to top of the page">
+        <i data-lucide="chevron-up"></i>
+    </button>
+
+    <!-- 11b. Gallery Lightbox Modal Backdrop -->
+    <div id="lightbox" class="lightbox" aria-hidden="true" role="dialog" aria-label="Image lightbox preview">
+        <button class="lightbox-close" id="lightbox-close" aria-label="Close Lightbox Modal">&times;</button>
+        <button class="lightbox-nav prev" id="lightbox-prev" aria-label="Previous Image">&#10094;</button>
+        <div class="lightbox-content">
+            <img id="lightbox-img" src="" alt="Enlarged gallery view">
+            <div id="lightbox-caption" class="lightbox-caption">Caption text</div>
+        </div>
+        <button class="lightbox-nav next" id="lightbox-next" aria-label="Next Image">&#10095;</button>
+    </div>
+
+    <!-- Lucide Icons CDN Script -->
+    <script src="https://unpkg.com/lucide@latest"></script>
+
+    <!-- Custom JavaScript -->
+    <script src="script.js?v=1.1"></script>
+</body>
+
+</html>
